@@ -20,5 +20,4 @@ A classic Snake game built using Java and Swing.
 2. Open in IntelliJ IDEA
 3. Run MainWindow.java
 
-## Screenshot
-(Add screenshot here)
+
